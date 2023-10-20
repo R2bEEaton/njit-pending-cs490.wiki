@@ -37,6 +37,8 @@ At this point it has not been implemented, but when we do: if there are any issu
 
 The purpose of a separate Identity table is to allow for multiple OAuth providers, but we only plan to use Google. This means it is slightly redundant, but it is good for future-proofing and for potentially allowing the user to set a different name and profile picture from their Google information.
 
+With these design choices, Google OAuth will _appear_ to be our auth provider even though it technically is not.
+
 ## Resources
 
 |Usage|URL|
