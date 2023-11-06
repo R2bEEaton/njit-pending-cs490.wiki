@@ -1,4 +1,4 @@
-## Using the tasks table and the taskList Json structure
+## Using the tasks table and the taskList JSON structure
 
 The Tasks table expects the date in the format "YYYY-MM-DD"
 
