@@ -37,3 +37,5 @@ _I'm not exactly sure if this is entirely true, but by testing and after many fa
 Dragging is mostly handled by `react-beautiful-dnd`, with a custom function for handling reordering when a card is dropped. The function removes the item from the previous array and inserts it in the new array. Use of the spread operator `...` is seen here for reasons described above.
 
 https://github.com/R2bEEaton/njit-pending-cs490/blob/1553692909f0891b49af290c60bed1fec6443882/web/src/components/TaskBox/TaskBox.jsx#L49C7-L62C8
+
+For `react-beautiful-dnd` purposes, it's crucial that all the TaskCard elements have a unique `key={}` property. I was thinking of using the task name, but that might not be unique, so some sort of unique ID is required for any tasks on the same day.
