@@ -39,3 +39,5 @@ The taskList Json should be structured like the following
     }
   ]
 }
+
+and just to be clear where it says "status": ["NotStarted","InProgress","Completed","RolledOver"], that means it should be one of the values conatained inside the brackets, not a list of those values.
