@@ -8,7 +8,7 @@ The taskList Json should be structured like the following
 {
   "Top Priority": [
     {
-      "position": "Int",
+      "id": "Int",
       "title": "String",
       "notes": "String",
       "status": ["NotStarted","InProgress","Completed","RolledOver"],
@@ -18,7 +18,7 @@ The taskList Json should be structured like the following
   ],
   "Important": [
     {
-      "position": "Int",
+      "id": "Int",
       "title": "String",
       "notes": "String",
       "status": ["NotStarted","InProgress","Completed","RolledOver"],
@@ -28,7 +28,7 @@ The taskList Json should be structured like the following
   ],
   "Other": [
     {
-      "position": "Int",
+      "id": "Int",
       "title": "String",
       "notes": "String",
       "status": ["NotStarted","InProgress","Completed","RolledOver"],
