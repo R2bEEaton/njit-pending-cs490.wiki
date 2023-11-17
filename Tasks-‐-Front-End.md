@@ -4,7 +4,9 @@ This is just a little page describing how the tasks are implemented on the front
 
 `HomePage -> TaskBox -> TaskType -> TaskCard`
 
-The tasks are in a state variable called `tasks` inside the HomePage component, following the defined JSON structure. The data is passed to TaskBox for handling the display and drag-and-drop. The components TaskType and TaskCard are generated dynamically according to their names. When a change is made to a card on the front end, changes are propagated upward to TaskType via a property function called `callback()`. The function of callback in TaskCard is described below. TaskType similarly accepts this change and propagates it upward to TaskBox. There is a similar callback for this purpose, but it should not need to be used for anything else at this level. At this point the `setTasks` state function which was passed into TaskBox as `updateTasksData` is called with the changes, then HomePage detects this page in a useEffect() and updates the database.
+The tasks are in a state variable called `tasks` inside the HomePage component, following the defined JSON structure. The data is passed to TaskBox for handling the display and drag-and-drop. The components TaskType and TaskCard are generated dynamically according to their names. When a change is made to a card on the front end, changes are propagated upward to TaskType via a property function called `callback()`. The function of callback in TaskCard is described below. TaskType similarly accepts this change and propagates it upward to TaskBox. There is a similar callback for this purpose, but it should not need to be used for anything else at this level. At this point the `setTasks` state function which was passed into TaskBox as `updateTasksData` is called with the changes, then HomePage detects this page in a `useEffect()` and updates the database.
+
+So if you want to change the tasks data, pass `setTasks` into your component, then call it when ready and the `useEffect()` in HomePage will handle the rest.
 
 ### Callback
 
